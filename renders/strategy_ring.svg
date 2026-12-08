@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3000 2700" width="3000" height="2700">
+<defs>
+<marker id="arrc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#efeadd"/></marker>
+<filter id="grey"><feColorMatrix type="saturate" values="0"/></filter>
+<pattern id="slot" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><line x1="0" y1="0" x2="0" y2="8" stroke="#b9b6ad" stroke-width="0.8"/></pattern>
+<clipPath id="spec-I"><circle cx="2081.7" cy="596.7" r="88"/></clipPath>
+<clipPath id="spec-II"><circle cx="2400.0" cy="1384.6" r="88"/></clipPath>
+<clipPath id="spec-III"><circle cx="1924.9" cy="2089.1" r="88"/></clipPath>
+<clipPath id="spec-IV"><circle cx="1075.1" cy="2089.1" r="88"/></clipPath>
+<clipPath id="spec-V"><circle cx="600.0" cy="1384.6" r="88"/></clipPath>
+<clipPath id="spec-VI"><circle cx="918.3" cy="596.7" r="88"/></clipPath>
+</defs><rect id="paper" width="100%" height="100%" fill="#f1efe9"/>
+<g id="disc"><circle cx="1500" cy="1290" r="800" fill="#3e5a45"/>
+<circle cx="1500" cy="1290" r="814" fill="none" stroke="#3e5a45" stroke-width="0.8" opacity="0.5"/>
+</g>
+<g id="dataset" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<path d="M1576.9 928.1 A370.0 370.0 0 1 1 1423.1 928.1" fill="none" stroke="#efeadd" stroke-width="0.5" opacity="0.6"/>
+<path id="tl-USE" d="M1423.5 896.4 A401.0 401.0 0 0 1 1576.5 896.4" fill="none"/>
+<text font-size="10.5" letter-spacing="2" fill="#b9c4b2"><textPath href="#tl-USE" startOffset="50%" text-anchor="middle">USE</textPath></text>
+<path d="M1593.6 849.8 A450.0 450.0 0 1 1 1406.4 849.8" fill="none" stroke="#efeadd" stroke-width="0.5" opacity="0.6"/>
+<path id="tl-DEBRIS" d="M1408.2 817.8 A481.0 481.0 0 0 1 1591.8 817.8" fill="none"/>
+<text font-size="10.5" letter-spacing="2" fill="#b9c4b2"><textPath href="#tl-DEBRIS" startOffset="50%" text-anchor="middle">DEBRIS</textPath></text>
+<path d="M1610.2 771.6 A530.0 530.0 0 1 1 1389.8 771.6" fill="none" stroke="#efeadd" stroke-width="0.5" opacity="0.6"/>
+<path id="tl-SEISMIC" d="M1389.1 719.7 A581.0 581.0 0 0 1 1610.9 719.7" fill="none"/>
+<text font-size="10.5" letter-spacing="2" fill="#b9c4b2"><textPath href="#tl-SEISMIC" startOffset="50%" text-anchor="middle">SEISMIC</textPath></text>
+<path d="M1635.1 654.2 A650.0 650.0 0 1 1 1364.9 654.2" fill="none" stroke="#efeadd" stroke-width="0.5" opacity="0.6"/>
+<path id="tl-CARBON" d="M1370.1 621.5 A681.0 681.0 0 0 1 1629.9 621.5" fill="none"/>
+<text font-size="10.5" letter-spacing="2" fill="#b9c4b2"><textPath href="#tl-CARBON" startOffset="50%" text-anchor="middle">CARBON</textPath></text>
+<path d="M1649.7 585.7 A720.0 720.0 0 1 1 1350.3 585.7" fill="none" stroke="#efeadd" stroke-width="0.5" opacity="0.6"/>
+<line x1="1576.9" y1="928.1" x2="1664.3" y2="517.3" stroke="#efeadd" stroke-width="0.8"/>
+<line x1="1843.1" y1="1151.4" x2="2232.5" y2="994.1" stroke="#efeadd" stroke-width="0.8"/>
+<g class="system" data-id="I">
+<path d="M1672.3 519.0 A790.0 790.0 0 0 1 2229.3 986.4 L2173.9 1009.5 A730.0 730.0 0 0 0 1659.2 577.6 Z" fill="#efeadd"/>
+<path id="nm-I" d="M1669.6 555.3 A754.0 754.0 0 0 1 2194.1 995.4" fill="none"/>
+<text font-size="13" letter-spacing="1.6" fill="#3e5a45"><textPath href="#nm-I" startOffset="50%" text-anchor="middle">I · DEBRIS GABION</textPath></text>
+<g transform="rotate(40.00 1760.3 979.8)">
+<text x="1760.3" y="976.4" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">riverbank restoration ·</text>
+<text x="1760.3" y="990.4" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">plinths · retaining</text>
+</g>
+<g transform="rotate(40.00 1811.8 918.5)">
+<circle cx="1789.8" cy="906.5" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1811.8" cy="906.5" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1833.8" cy="906.5" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<text x="1811.8" y="934.5" font-size="10" font-style="italic" text-anchor="middle" fill="#b9c4b2">broken brick, concrete, stone</text>
+</g>
+<g transform="rotate(40.00 1876.0 841.9)">
+<text x="1876.0" y="838.4" font-size="12" text-anchor="middle" fill="#efeadd">wire-mesh confinement · flexible</text>
+<text x="1876.0" y="853.4" font-size="12" text-anchor="middle" fill="#efeadd">mass</text>
+</g>
+<g transform="rotate(40.00 1940.3 765.3)">
+<text x="1940.3" y="761.9" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">debris ≈ 0 new · steel wire: to</text>
+<text x="1940.3" y="775.9" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">measure</text>
+</g>
+</g>
+<line x1="1843.1" y1="1151.4" x2="2232.5" y2="994.1" stroke="#efeadd" stroke-width="0.8"/>
+<line x1="1806.7" y1="1496.9" x2="2154.9" y2="1731.8" stroke="#efeadd" stroke-width="0.8"/>
+<g class="system" data-id="II">
+<path d="M2235.5 1001.7 A790.0 790.0 0 0 1 2159.5 1724.9 L2109.4 1691.9 A730.0 730.0 0 0 0 2179.7 1023.6 Z" fill="#efeadd"/>
+<path id="nm-II" d="M2142.4 1707.2 A766.0 766.0 0 0 0 2215.1 1015.5" fill="none"/>
+<text font-size="13" letter-spacing="1.6" fill="#3e5a45"><textPath href="#nm-II" startOffset="50%" text-anchor="middle">II · RAMMED EARTH + TIMBER BANDS</textPath></text>
+<g transform="rotate(276.00 1902.8 1332.3)">
+<text x="1902.8" y="1336.0" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">1–2 storey walls</text>
+</g>
+<g transform="rotate(276.00 1982.3 1340.7)">
+<circle cx="1960.3" cy="1352.7" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1982.3" cy="1352.7" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="2004.3" cy="1352.7" r="7" fill="none" stroke="#efeadd" stroke-width="1"/>
+<text x="1982.3" y="1332.7" font-size="10" font-style="italic" text-anchor="middle" fill="#b9c4b2">excavated clay &amp; sand</text>
+</g>
+<g transform="rotate(276.00 2081.8 1351.1)">
+<text x="2081.8" y="1347.6" font-size="12" text-anchor="middle" fill="#efeadd">timber seismic bands at sill &amp;</text>
+<text x="2081.8" y="1362.6" font-size="12" text-anchor="middle" fill="#efeadd">lintel</text>
+</g>
+<g transform="rotate(276.00 2181.2 1361.6)">
+<text x="2181.2" y="1365.6" font-size="12" text-anchor="middle" fill="#efeadd">≈ 20 kgCO2e/t</text>
+</g>
+</g>
+<line x1="1806.7" y1="1496.9" x2="2154.9" y2="1731.8" stroke="#efeadd" stroke-width="0.8"/>
+<line x1="1500.0" y1="1660.0" x2="1500.0" y2="2080.0" stroke="#efeadd" stroke-width="0.8"/>
+<g class="system" data-id="III">
+<path d="M2150.3 1738.6 A790.0 790.0 0 0 1 1508.3 2080.0 L1507.6 2020.0 A730.0 730.0 0 0 0 2100.9 1704.5 Z" fill="#efeadd"/>
+<path id="nm-III" d="M1513.4 2055.9 A766.0 766.0 0 0 0 2127.5 1729.4" fill="none"/>
+<text font-size="13" letter-spacing="1.6" fill="#3e5a45"><textPath href="#nm-III" startOffset="50%" text-anchor="middle">III · INTERLOCKING CSEB</textPath></text>
+<g transform="rotate(332.00 1690.1 1647.6)">
+<text x="1690.1" y="1651.3" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">walls · infill</text>
+</g>
+<g transform="rotate(332.00 1727.7 1718.2)">
+<circle cx="1705.7" cy="1730.2" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1727.7" cy="1730.2" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1749.7" cy="1730.2" r="7" fill="none" stroke="#efeadd" stroke-width="1"/>
+<text x="1727.7" y="1710.2" font-size="10" font-style="italic" text-anchor="middle" fill="#b9c4b2">mortar fines as filler</text>
+</g>
+<g transform="rotate(332.00 1774.6 1806.5)">
+<text x="1774.6" y="1810.5" font-size="12" text-anchor="middle" fill="#efeadd">vertical rebar in cores · bond beam</text>
+</g>
+<g transform="rotate(332.00 1821.6 1894.8)">
+<text x="1821.6" y="1898.8" font-size="12" text-anchor="middle" fill="#efeadd">60–80 kgCO2e/t</text>
+</g>
+</g>
+<line x1="1500.0" y1="1660.0" x2="1500.0" y2="2080.0" stroke="#efeadd" stroke-width="0.8"/>
+<line x1="1193.3" y1="1496.9" x2="845.1" y2="1731.8" stroke="#efeadd" stroke-width="0.8"/>
+<g class="system" data-id="IV">
+<path d="M1491.7 2080.0 A790.0 790.0 0 0 1 849.7 1738.6 L899.1 1704.5 A730.0 730.0 0 0 0 1492.4 2020.0 Z" fill="#efeadd"/>
+<path id="nm-IV" d="M872.5 1729.4 A766.0 766.0 0 0 0 1486.6 2055.9" fill="none"/>
+<text font-size="13" letter-spacing="1.6" fill="#3e5a45"><textPath href="#nm-IV" startOffset="50%" text-anchor="middle">IV · BAMBOO + REUSED TIMBER</textPath></text>
+<g transform="rotate(388.00 1309.9 1647.6)">
+<text x="1309.9" y="1651.3" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">frames · roofs · upper storeys</text>
+</g>
+<g transform="rotate(388.00 1272.3 1718.2)">
+<circle cx="1250.3" cy="1730.2" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1272.3" cy="1730.2" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1294.3" cy="1730.2" r="7" fill="none" stroke="#efeadd" stroke-width="1"/>
+<text x="1272.3" y="1710.2" font-size="10" font-style="italic" text-anchor="middle" fill="#b9c4b2">salvaged beams &amp; joists</text>
+</g>
+<g transform="rotate(388.00 1225.4 1806.5)">
+<text x="1225.4" y="1803.0" font-size="12" text-anchor="middle" fill="#efeadd">light ductile frame · X-bracing ·</text>
+<text x="1225.4" y="1818.0" font-size="12" text-anchor="middle" fill="#efeadd">bolted joints</text>
+</g>
+<g transform="rotate(388.00 1178.4 1894.8)">
+<text x="1178.4" y="1898.5" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">to measure (local bamboo)</text>
+</g>
+</g>
+<line x1="1193.3" y1="1496.9" x2="845.1" y2="1731.8" stroke="#efeadd" stroke-width="0.8"/>
+<line x1="1156.9" y1="1151.4" x2="767.5" y2="994.1" stroke="#efeadd" stroke-width="0.8"/>
+<g class="system" data-id="V">
+<path d="M840.5 1724.9 A790.0 790.0 0 0 1 764.5 1001.7 L820.3 1023.6 A730.0 730.0 0 0 0 890.6 1691.9 Z" fill="#efeadd"/>
+<path id="nm-V" d="M784.9 1015.5 A766.0 766.0 0 0 0 857.6 1707.2" fill="none"/>
+<text font-size="13" letter-spacing="1.6" fill="#3e5a45"><textPath href="#nm-V" startOffset="50%" text-anchor="middle">V · SALVAGED BRICK + TIMBER LACING</textPath></text>
+<g transform="rotate(444.00 1097.2 1332.3)">
+<text x="1097.2" y="1336.0" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">walls · heritage repair</text>
+</g>
+<g transform="rotate(444.00 1017.7 1340.7)">
+<circle cx="995.7" cy="1352.7" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1017.7" cy="1352.7" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1039.7" cy="1352.7" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<text x="1017.7" y="1332.7" font-size="10" font-style="italic" text-anchor="middle" fill="#b9c4b2">intact salvaged bricks</text>
+</g>
+<g transform="rotate(444.00 918.2 1351.1)">
+<text x="918.2" y="1355.1" font-size="12" text-anchor="middle" fill="#efeadd">timber lacing with through-ties</text>
+</g>
+<g transform="rotate(444.00 818.8 1361.6)">
+<text x="818.8" y="1365.6" font-size="12" text-anchor="middle" fill="#efeadd">avoids ≈ 168 kgCO2e/t new brick</text>
+</g>
+</g>
+<line x1="1156.9" y1="1151.4" x2="767.5" y2="994.1" stroke="#efeadd" stroke-width="0.8"/>
+<line x1="1423.1" y1="928.1" x2="1335.7" y2="517.3" stroke="#efeadd" stroke-width="0.8"/>
+<g class="system" data-id="VI">
+<path d="M770.7 986.4 A790.0 790.0 0 0 1 1327.7 519.0 L1340.8 577.6 A730.0 730.0 0 0 0 826.1 1009.5 Z" fill="#efeadd"/>
+<path id="nm-VI" d="M805.9 995.4 A754.0 754.0 0 0 1 1330.4 555.3" fill="none"/>
+<text font-size="13" letter-spacing="1.6" fill="#3e5a45"><textPath href="#nm-VI" startOffset="50%" text-anchor="middle">VI · RUBBLE STONE + THROUGH-STONES</textPath></text>
+<g transform="rotate(320.00 1239.7 979.8)">
+<text x="1239.7" y="983.4" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">plinths · load-bearing walls</text>
+</g>
+<g transform="rotate(320.00 1188.2 918.5)">
+<circle cx="1166.2" cy="906.5" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1188.2" cy="906.5" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<circle cx="1210.2" cy="906.5" r="7" fill="#efeadd" stroke="#efeadd" stroke-width="1"/>
+<text x="1188.2" y="934.5" font-size="10" font-style="italic" text-anchor="middle" fill="#b9c4b2">rubble stone, reused rebar</text>
+</g>
+<g transform="rotate(320.00 1124.0 841.9)">
+<text x="1124.0" y="838.4" font-size="12" text-anchor="middle" fill="#efeadd">through-stones · corner stitches ·</text>
+<text x="1124.0" y="853.4" font-size="12" text-anchor="middle" fill="#efeadd">band</text>
+</g>
+<g transform="rotate(320.00 1059.7 765.3)">
+<text x="1059.7" y="768.9" font-size="11" font-style="italic" text-anchor="middle" fill="#b9c4b2">to measure</text>
+</g>
+</g>
+</g>
+<g id="programme" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<circle cx="1500" cy="1290" r="350" fill="none" stroke="#efeadd" stroke-width="0.5" opacity="0.5"/>
+<path d="M1528.5 1087.0 A205.0 205.0 0 0 1 1661.5 1163.8" fill="none" stroke="#efeadd" stroke-width="1.8" marker-end="url(#arrc)"/>
+<circle cx="1500.0" cy="1085.0" r="13" fill="#efeadd"/><text x="1500.0" y="1089.0" font-size="11" text-anchor="middle" fill="#3e5a45">1</text>
+<text x="1500.0" y="1010.5" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">SALVAGE &amp; SORT AT</text>
+<text x="1500.0" y="1023.5" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">SOURCE</text>
+<path d="M1690.1 1213.2 A205.0 205.0 0 0 1 1690.1 1366.8" fill="none" stroke="#efeadd" stroke-width="1.8" marker-end="url(#arrc)"/>
+<circle cx="1677.5" cy="1187.5" r="13" fill="#efeadd"/><text x="1677.5" y="1191.5" font-size="11" text-anchor="middle" fill="#3e5a45">2</text>
+<text x="1739.9" y="1142.5" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">DIVERT FROM</text>
+<text x="1739.9" y="1155.5" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">RIVERBANKS TO</text>
+<text x="1739.9" y="1168.5" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">SORTING YARDS</text>
+<path d="M1661.5 1416.2 A205.0 205.0 0 0 1 1528.5 1493.0" fill="none" stroke="#efeadd" stroke-width="1.8" marker-end="url(#arrc)"/>
+<circle cx="1677.5" cy="1392.5" r="13" fill="#efeadd"/><text x="1677.5" y="1396.5" font-size="11" text-anchor="middle" fill="#3e5a45">3</text>
+<text x="1739.9" y="1432.5" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">CRUSH &amp; GRADE</text>
+<path d="M1471.5 1493.0 A205.0 205.0 0 0 1 1338.5 1416.2" fill="none" stroke="#efeadd" stroke-width="1.8" marker-end="url(#arrc)"/>
+<circle cx="1500.0" cy="1495.0" r="13" fill="#efeadd"/><text x="1500.0" y="1499.0" font-size="11" text-anchor="middle" fill="#3e5a45">4</text>
+<text x="1500.0" y="1558.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">MAKE: FILL,</text>
+<text x="1500.0" y="1571.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">BLOCKS, GABIONS,</text>
+<text x="1500.0" y="1584.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">SUB-BASE</text>
+<path d="M1309.9 1366.8 A205.0 205.0 0 0 1 1309.9 1213.2" fill="none" stroke="#efeadd" stroke-width="1.8" marker-end="url(#arrc)"/>
+<circle cx="1322.5" cy="1392.5" r="13" fill="#efeadd"/><text x="1322.5" y="1396.5" font-size="11" text-anchor="middle" fill="#3e5a45">5</text>
+<text x="1260.1" y="1426.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">REBUILD</text>
+<text x="1260.1" y="1439.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">SEISMIC-SAFE</text>
+<path d="M1338.5 1163.8 A205.0 205.0 0 0 1 1471.5 1087.0" fill="none" stroke="#efeadd" stroke-width="1.8" marker-end="url(#arrc)"/>
+<circle cx="1322.5" cy="1187.5" r="13" fill="#efeadd"/><text x="1322.5" y="1191.5" font-size="11" text-anchor="middle" fill="#3e5a45">6</text>
+<text x="1260.1" y="1149.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">MONITOR: SATELLITE</text>
+<text x="1260.1" y="1162.0" font-size="10.5" letter-spacing="0.8" text-anchor="middle" fill="#efeadd">+ CARBON PILOT</text>
+<text x="1500" y="1260" font-size="21" letter-spacing="4" text-anchor="middle" fill="#efeadd">DEBRIS</text>
+<text x="1500" y="1286" font-size="21" letter-spacing="4" text-anchor="middle" fill="#efeadd">REUSE</text>
+<text x="1500" y="1312" font-size="21" letter-spacing="4" text-anchor="middle" fill="#efeadd">PROGRAMME</text>
+<text x="1500" y="1336" font-size="10.5" font-style="italic" letter-spacing="1" text-anchor="middle" fill="#b9c4b2">the regenerative twin of the impact loop</text>
+</g>
+<g id="specimens" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<line x1="2016.8" y1="674.1" x2="2023.9" y2="665.7" stroke="#3e5a45" stroke-width="0.7"/>
+<image href="../specimens/styled/spec_1.png" x="1993.7" y="508.7" width="176" height="176" preserveAspectRatio="xMidYMid slice" clip-path="url(#spec-I)" filter="url(#grey)"/>
+<circle cx="2081.7" cy="596.7" r="88" fill="none" stroke="#3e5a45" stroke-width="0.8"/>
+<text x="2081.7" y="496.7" font-size="20" letter-spacing="3" text-anchor="middle" fill="#3e5a45">I</text>
+<line x1="2299.6" y1="1374.0" x2="2310.5" y2="1375.2" stroke="#3e5a45" stroke-width="0.7"/>
+<image href="../specimens/styled/spec_2.png" x="2312.0" y="1296.6" width="176" height="176" preserveAspectRatio="xMidYMid slice" clip-path="url(#spec-II)" filter="url(#grey)"/>
+<circle cx="2400.0" cy="1384.6" r="88" fill="none" stroke="#3e5a45" stroke-width="0.8"/>
+<text x="2400.0" y="1496.6" font-size="20" letter-spacing="3" text-anchor="middle" fill="#3e5a45">II</text>
+<line x1="1877.5" y1="1999.9" x2="1882.6" y2="2009.6" stroke="#3e5a45" stroke-width="0.7"/>
+<image href="../specimens/styled/spec_3.png" x="1836.9" y="2001.1" width="176" height="176" preserveAspectRatio="xMidYMid slice" clip-path="url(#spec-III)" filter="url(#grey)"/>
+<circle cx="1924.9" cy="2089.1" r="88" fill="none" stroke="#3e5a45" stroke-width="0.8"/>
+<text x="1924.9" y="2201.1" font-size="20" letter-spacing="3" text-anchor="middle" fill="#3e5a45">III</text>
+<line x1="1122.5" y1="1999.9" x2="1117.4" y2="2009.6" stroke="#3e5a45" stroke-width="0.7"/>
+<image href="../specimens/styled/spec_4.png" x="987.1" y="2001.1" width="176" height="176" preserveAspectRatio="xMidYMid slice" clip-path="url(#spec-IV)" filter="url(#grey)"/>
+<circle cx="1075.1" cy="2089.1" r="88" fill="none" stroke="#3e5a45" stroke-width="0.8"/>
+<text x="1075.1" y="2201.1" font-size="20" letter-spacing="3" text-anchor="middle" fill="#3e5a45">IV</text>
+<line x1="700.4" y1="1374.0" x2="689.5" y2="1375.2" stroke="#3e5a45" stroke-width="0.7"/>
+<image href="../specimens/styled/spec_5.png" x="512.0" y="1296.6" width="176" height="176" preserveAspectRatio="xMidYMid slice" clip-path="url(#spec-V)" filter="url(#grey)"/>
+<circle cx="600.0" cy="1384.6" r="88" fill="none" stroke="#3e5a45" stroke-width="0.8"/>
+<text x="600.0" y="1496.6" font-size="20" letter-spacing="3" text-anchor="middle" fill="#3e5a45">V</text>
+<line x1="983.2" y1="674.1" x2="976.1" y2="665.7" stroke="#3e5a45" stroke-width="0.7"/>
+<image href="../specimens/styled/spec_6.png" x="830.3" y="508.7" width="176" height="176" preserveAspectRatio="xMidYMid slice" clip-path="url(#spec-VI)" filter="url(#grey)"/>
+<circle cx="918.3" cy="596.7" r="88" fill="none" stroke="#3e5a45" stroke-width="0.8"/>
+<text x="918.3" y="496.7" font-size="20" letter-spacing="3" text-anchor="middle" fill="#3e5a45">VI</text>
+</g>
+<g id="title" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="110" y="100" font-size="30" letter-spacing="4" fill="#111">VI. STRATEGY: CLOSING THE LOOP</text>
+<text x="110" y="132" font-size="15" font-style="italic" fill="#555">A debris reuse programme feeding a seismic material dataset of local, low-carbon construction systems for the Kathmandu Valley</text></g>
+<g id="legend" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" letter-spacing="1" fill="#222">
+<circle cx="116" cy="2400" r="7" fill="#3e5a45"/><circle cx="136" cy="2400" r="7" fill="#3e5a45"/><circle cx="156" cy="2400" r="7" fill="#3e5a45"/><text x="180" y="2404">DEBRIS CONTENT: HIGH · PARTIAL (FILLED DOTS)</text>
+<text x="110" y="2432" fill="#3e5a45">60–80 kgCO2e/t</text><text x="260" y="2432">CARBON FROM RING V (SOURCED); ITALIC = STILL TO BE MEASURED</text>
+<line x1="110" y1="2456" x2="156" y2="2456" stroke="#3e5a45" stroke-width="1.8"/><text x="180" y="2460">REUSE PROGRAMME LOOP (REPLACES THE RED DUMPING–FLOOD LOOP OF RING IV)</text>
+<text x="110" y="2496" font-size="12" fill="#444">CLOSES:  I seismic risk → seismic detailing in every system  ·  III inert fraction → feedstock  ·  IV 11 riverbank zones → diverted  ·  V new steel/cement/brick → avoided</text>
+</g>
+<text x="110" y="2640" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-style="italic" fill="#777">Debris-content and use ratings are the design team’s assessment, to be tested in the pilot. Seismic measures follow the Nepal reconstruction design catalogue (DUDBC/NSET) and NBC 202/203; verify each detail before publication.</text>
+</svg>

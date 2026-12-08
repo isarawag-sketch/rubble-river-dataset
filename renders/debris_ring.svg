@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2700 2300" width="2700" height="2300">
+<defs>
+<pattern id="brick" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#111"/><circle cx="7" cy="6" r="1.3" fill="#111"/><circle cx="4" cy="9" r="0.9" fill="#111"/></pattern>
+<pattern id="concrete" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 0 L10 10 M10 0 L0 10" stroke="#111" stroke-width="0.7"/></pattern>
+<pattern id="fines" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="0.6" fill="#111"/><circle cx="6" cy="5" r="0.6" fill="#111"/></pattern>
+<pattern id="soil" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#555"/></pattern>
+<pattern id="stone" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="5" fill="none" stroke="#111" stroke-width="0.7"/></pattern>
+<pattern id="tile" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(20)"><line x1="0" y1="3" x2="12" y2="3" stroke="#111" stroke-width="0.8"/></pattern>
+<pattern id="steel" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="2" x2="0" y2="10" stroke="#777" stroke-width="1.6"/></pattern>
+<pattern id="cgi" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 5 Q2.5 0 5 5 T10 5" fill="none" stroke="#777" stroke-width="0.8"/></pattern>
+<pattern id="timber" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(-30)"><line x1="0" y1="2" x2="14" y2="2" stroke="#777" stroke-width="0.6"/><line x1="0" y1="8" x2="14" y2="8" stroke="#777" stroke-width="0.6"/></pattern>
+<pattern id="joinery" width="12" height="12" patternUnits="userSpaceOnUse"><rect x="2" y="2" width="8" height="8" fill="none" stroke="#777" stroke-width="0.7"/></pattern>
+<pattern id="brickfull" width="12" height="12" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="10" height="4" fill="none" stroke="#777" stroke-width="0.7"/><rect x="7" y="7" width="10" height="4" fill="none" stroke="#777" stroke-width="0.7"/></pattern>
+</defs><rect id="paper" width="100%" height="100%" fill="#f1efe9"/>
+<g id="materials">
+<g class="mat inert" data-key="brick"><path d="M1398.8 632.4 A500.0 500.0 0 0 1 1639.0 722.0 L1540.7 860.7 A330.0 330.0 0 0 0 1382.2 801.6 Z" fill="#e4e1d9"/><path d="M1398.8 632.4 A500.0 500.0 0 0 1 1639.0 722.0 L1540.7 860.7 A330.0 330.0 0 0 0 1382.2 801.6 Z" fill="url(#brick)" opacity="0.9"/><path d="M1398.8 632.4 A500.0 500.0 0 0 1 1639.0 722.0 L1540.7 860.7 A330.0 330.0 0 0 0 1382.2 801.6 Z" fill="none" stroke="#111" stroke-width="0.8"/></g>
+<g class="mat inert" data-key="concrete"><path d="M1647.5 728.1 A500.0 500.0 0 0 1 1807.5 928.4 L1652.0 996.9 A330.0 330.0 0 0 0 1546.3 864.8 Z" fill="#e4e1d9"/><path d="M1647.5 728.1 A500.0 500.0 0 0 1 1807.5 928.4 L1652.0 996.9 A330.0 330.0 0 0 0 1546.3 864.8 Z" fill="url(#concrete)" opacity="0.9"/><path d="M1647.5 728.1 A500.0 500.0 0 0 1 1807.5 928.4 L1652.0 996.9 A330.0 330.0 0 0 0 1546.3 864.8 Z" fill="none" stroke="#111" stroke-width="0.8"/></g>
+<g class="mat inert" data-key="mortar"><path d="M1811.7 938.0 A500.0 500.0 0 0 1 1846.1 1192.0 L1677.5 1170.9 A330.0 330.0 0 0 0 1654.7 1003.3 Z" fill="#e4e1d9"/><path d="M1811.7 938.0 A500.0 500.0 0 0 1 1846.1 1192.0 L1677.5 1170.9 A330.0 330.0 0 0 0 1654.7 1003.3 Z" fill="url(#fines)" opacity="0.9"/><path d="M1811.7 938.0 A500.0 500.0 0 0 1 1846.1 1192.0 L1677.5 1170.9 A330.0 330.0 0 0 0 1654.7 1003.3 Z" fill="none" stroke="#111" stroke-width="0.8"/></g>
+<g class="mat inert" data-key="soil"><path d="M1844.7 1202.4 A500.0 500.0 0 0 1 1743.8 1438.1 L1609.9 1333.3 A330.0 330.0 0 0 0 1676.5 1177.8 Z" fill="#e4e1d9"/><path d="M1844.7 1202.4 A500.0 500.0 0 0 1 1743.8 1438.1 L1609.9 1333.3 A330.0 330.0 0 0 0 1676.5 1177.8 Z" fill="url(#soil)" opacity="0.9"/><path d="M1844.7 1202.4 A500.0 500.0 0 0 1 1743.8 1438.1 L1609.9 1333.3 A330.0 330.0 0 0 0 1676.5 1177.8 Z" fill="none" stroke="#111" stroke-width="0.8"/></g>
+<g class="mat inert" data-key="stone"><path d="M1737.3 1446.3 A500.0 500.0 0 0 1 1529.6 1596.6 L1468.6 1438.0 A330.0 330.0 0 0 0 1605.6 1338.7 Z" fill="#e4e1d9"/><path d="M1737.3 1446.3 A500.0 500.0 0 0 1 1529.6 1596.6 L1468.6 1438.0 A330.0 330.0 0 0 0 1605.6 1338.7 Z" fill="url(#stone)" opacity="0.9"/><path d="M1737.3 1446.3 A500.0 500.0 0 0 1 1529.6 1596.6 L1468.6 1438.0 A330.0 330.0 0 0 0 1605.6 1338.7 Z" fill="none" stroke="#111" stroke-width="0.8"/></g>
+<g class="mat inert" data-key="tile"><path d="M1519.8 1600.3 A500.0 500.0 0 0 1 1264.4 1622.6 L1293.5 1455.1 A330.0 330.0 0 0 0 1462.1 1440.4 Z" fill="#e4e1d9"/><path d="M1519.8 1600.3 A500.0 500.0 0 0 1 1264.4 1622.6 L1293.5 1455.1 A330.0 330.0 0 0 0 1462.1 1440.4 Z" fill="url(#tile)" opacity="0.9"/><path d="M1519.8 1600.3 A500.0 500.0 0 0 1 1264.4 1622.6 L1293.5 1455.1 A330.0 330.0 0 0 0 1462.1 1440.4 Z" fill="none" stroke="#111" stroke-width="0.8"/></g>
+<g class="mat salvage" data-key="steel"><path d="M1170.4 1596.6 A500.0 500.0 0 0 1 962.7 1446.3 L1094.4 1338.7 A330.0 330.0 0 0 0 1231.4 1438.0 Z" fill="#f1efe9"/><path d="M1170.4 1596.6 A500.0 500.0 0 0 1 962.7 1446.3 L1094.4 1338.7 A330.0 330.0 0 0 0 1231.4 1438.0 Z" fill="url(#steel)" opacity="0.8"/><path d="M1170.4 1596.6 A500.0 500.0 0 0 1 962.7 1446.3 L1094.4 1338.7 A330.0 330.0 0 0 0 1231.4 1438.0 Z" fill="none" stroke="#888" stroke-width="0.8"/></g>
+<g class="mat salvage" data-key="cgi"><path d="M956.2 1438.1 A500.0 500.0 0 0 1 855.3 1202.4 L1023.5 1177.8 A330.0 330.0 0 0 0 1090.1 1333.3 Z" fill="#f1efe9"/><path d="M956.2 1438.1 A500.0 500.0 0 0 1 855.3 1202.4 L1023.5 1177.8 A330.0 330.0 0 0 0 1090.1 1333.3 Z" fill="url(#cgi)" opacity="0.8"/><path d="M956.2 1438.1 A500.0 500.0 0 0 1 855.3 1202.4 L1023.5 1177.8 A330.0 330.0 0 0 0 1090.1 1333.3 Z" fill="none" stroke="#888" stroke-width="0.8"/></g>
+<g class="mat salvage" data-key="timber"><path d="M853.9 1192.0 A500.0 500.0 0 0 1 888.3 938.0 L1045.3 1003.3 A330.0 330.0 0 0 0 1022.5 1170.9 Z" fill="#f1efe9"/><path d="M853.9 1192.0 A500.0 500.0 0 0 1 888.3 938.0 L1045.3 1003.3 A330.0 330.0 0 0 0 1022.5 1170.9 Z" fill="url(#timber)" opacity="0.8"/><path d="M853.9 1192.0 A500.0 500.0 0 0 1 888.3 938.0 L1045.3 1003.3 A330.0 330.0 0 0 0 1022.5 1170.9 Z" fill="none" stroke="#888" stroke-width="0.8"/></g>
+<g class="mat salvage" data-key="joinery"><path d="M892.5 928.4 A500.0 500.0 0 0 1 1052.5 728.1 L1153.7 864.8 A330.0 330.0 0 0 0 1048.0 996.9 Z" fill="#f1efe9"/><path d="M892.5 928.4 A500.0 500.0 0 0 1 1052.5 728.1 L1153.7 864.8 A330.0 330.0 0 0 0 1048.0 996.9 Z" fill="url(#joinery)" opacity="0.8"/><path d="M892.5 928.4 A500.0 500.0 0 0 1 1052.5 728.1 L1153.7 864.8 A330.0 330.0 0 0 0 1048.0 996.9 Z" fill="none" stroke="#888" stroke-width="0.8"/></g>
+<g class="mat salvage" data-key="intact"><path d="M1061.0 722.0 A500.0 500.0 0 0 1 1301.2 632.4 L1317.8 801.6 A330.0 330.0 0 0 0 1159.3 860.7 Z" fill="#f1efe9"/><path d="M1061.0 722.0 A500.0 500.0 0 0 1 1301.2 632.4 L1317.8 801.6 A330.0 330.0 0 0 0 1159.3 860.7 Z" fill="url(#brickfull)" opacity="0.8"/><path d="M1061.0 722.0 A500.0 500.0 0 0 1 1301.2 632.4 L1317.8 801.6 A330.0 330.0 0 0 0 1159.3 860.7 Z" fill="none" stroke="#888" stroke-width="0.8"/></g>
+</g>
+<g id="fate" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<path d="M1397.8 584.1 A548.0 548.0 0 1 1 1250.6 1668.9 L1256.4 1637.4 A516.0 516.0 0 1 0 1395.0 616.0 Z" fill="#111"/>
+<path d="M1158.5 1643.4 A548.0 548.0 0 0 1 1302.2 584.1 L1305.0 616.0 A516.0 516.0 0 0 0 1169.7 1613.5 Z" fill="none" stroke="#7a7a7a" stroke-width="1" stroke-dasharray="4 3"/>
+<path id="t_dumped" d="M1396.0 604.0 A528.0 528.0 0 1 1 1254.2 1649.2" fill="none"/>
+<text font-size="12" letter-spacing="2.5" fill="#f1efe9"><textPath href="#t_dumped" startOffset="50%" text-anchor="middle">DUMPED ON SITE-EDGES AS INERT “FREE FILL”</textPath></text>
+<path id="t_salv" d="M1303.3 596.0 A536.0 536.0 0 0 0 1162.7 1632.2" fill="none"/>
+<text font-size="12" letter-spacing="2.5" fill="#444"><textPath href="#t_salv" startOffset="50%" text-anchor="middle">SALVAGED ON SITE · SOLD TO KABADIWALAS</textPath></text>
+</g>
+<g id="destinations" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<path class="dest" data-cat="river" data-n="11" d="M1406.5 532.7 A600.0 600.0 0 0 1 1906.4 1354.5 L1871.2 1340.2 A562.0 562.0 0 0 0 1402.9 570.5 Z" fill="#c62828"/>
+<path id="t_dest_river" d="M1403.5 518.3 A614.0 614.0 0 0 1 1917.8 1363.7" fill="none"/>
+<text font-size="11.5" letter-spacing="2.5" fill="#c62828"><textPath href="#t_dest_river" startOffset="50%" text-anchor="middle">RIVERBANK INFILL · 11/19 ZONES</textPath></text>
+<path class="dest" data-cat="fringe" data-n="6" d="M1903.2 1362.2 A600.0 600.0 0 0 1 1448.7 1721.8 L1442.4 1684.3 A562.0 562.0 0 0 0 1868.2 1347.5 Z" fill="#555"/>
+<path id="t_dest_fringe" d="M1448.3 1746.2 A624.0 624.0 0 0 0 1927.0 1367.5" fill="none"/>
+<text font-size="11.5" letter-spacing="2.5" fill="#555"><textPath href="#t_dest_fringe" startOffset="50%" text-anchor="middle">PERI-URBAN FILL · 6/19 ZONES</textPath></text>
+<path class="dest" data-cat="highway" data-n="2" d="M1440.4 1723.1 A600.0 600.0 0 0 1 1245.2 1720.8 L1251.9 1683.4 A562.0 562.0 0 0 0 1434.7 1685.6 Z" fill="#999"/>
+<text x="1342.3" y="1770.0" font-size="11.5" letter-spacing="1.2" text-anchor="middle" fill="#666">HIGHWAY EDGE · 2/19 ZONES</text>
+</g>
+<g id="labels" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<path d="M1579.2 515.4 L1594.6 474.1 L1622.6 474.1" fill="none" stroke="#111" stroke-width="0.6"/>
+<rect x="1591.1" y="470.6" width="7" height="7" fill="#111"/>
+<text x="1630.6" y="472.1" font-size="14.5" letter-spacing="1.3" text-anchor="start" fill="#111">BROKEN BRICK MASONRY</text>
+<text x="1630.6" y="488.1" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="start" fill="#5f7f62">→ recycled brick-chip aggregate · sub-base</text>
+<path d="M1862.4 720.4 L1896.8 692.9 L1924.8 692.9" fill="none" stroke="#111" stroke-width="0.6"/>
+<rect x="1893.3" y="689.4" width="7" height="7" fill="#111"/>
+<text x="1932.8" y="690.9" font-size="14.5" letter-spacing="1.3" text-anchor="start" fill="#111">CONCRETE CHUNKS</text>
+<text x="1932.8" y="706.9" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="start" fill="#5f7f62">→ recycled concrete aggregate (RCA)</text>
+<path d="M2000.0 1041.8 L2043.6 1035.9 L2071.6 1035.9" fill="none" stroke="#111" stroke-width="0.6"/>
+<rect x="2040.1" y="1032.4" width="7" height="7" fill="#111"/>
+<text x="2079.6" y="1033.9" font-size="14.5" letter-spacing="1.3" text-anchor="start" fill="#111">MORTAR &amp; PLASTER FINES</text>
+<text x="2079.6" y="1049.9" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="start" fill="#5f7f62">→ filler for stabilised earth blocks</text>
+<path d="M1953.0 1388.2 L1993.5 1405.6 L2021.5 1405.6" fill="none" stroke="#111" stroke-width="0.6"/>
+<rect x="1990.0" y="1402.1" width="7" height="7" fill="#111"/>
+<text x="2029.5" y="1403.6" font-size="14.5" letter-spacing="1.3" text-anchor="start" fill="#111">EXCAVATED CLAY &amp; SAND</text>
+<text x="2029.5" y="1419.6" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="start" fill="#5f7f62">→ rammed earth · CSEB</text>
+<path d="M1734.7 1661.3 L1760.6 1697.0 L1788.6 1697.0" fill="none" stroke="#111" stroke-width="0.6"/>
+<rect x="1757.1" y="1693.5" width="7" height="7" fill="#111"/>
+<text x="1796.6" y="1695.0" font-size="14.5" letter-spacing="1.3" text-anchor="start" fill="#111">RUBBLE STONE</text>
+<text x="1796.6" y="1711.0" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="start" fill="#5f7f62">→ gabions · dry-stone masonry</text>
+<path d="M1407.2 1783.5 L1411.0 1827.3 L1439.0 1827.3" fill="none" stroke="#111" stroke-width="0.6"/>
+<rect x="1407.5" y="1823.8" width="7" height="7" fill="#111"/>
+<text x="1447.0" y="1825.3" font-size="14.5" letter-spacing="1.3" text-anchor="start" fill="#111">ROOF TILE &amp; SHARDS</text>
+<text x="1447.0" y="1841.3" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="start" fill="#5f7f62">→ graded drainage fill</text>
+<path d="M1020.4 1585.2 L939.4 1697.0 L911.4 1697.0" fill="none" stroke="#666" stroke-width="0.6"/>
+<rect x="935.9" y="1693.5" width="7" height="7" fill="#666"/>
+<text x="903.4" y="1695.0" font-size="14.5" letter-spacing="1.3" text-anchor="end" fill="#666">REBAR &amp; STRUCTURAL STEEL</text>
+<text x="903.4" y="1711.0" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="end" fill="#5f7f62">→ already resold: scrap loop</text>
+<path d="M833.4 1351.2 L706.5 1405.6 L678.5 1405.6" fill="none" stroke="#666" stroke-width="0.6"/>
+<rect x="703.0" y="1402.1" width="7" height="7" fill="#666"/>
+<text x="670.5" y="1403.6" font-size="14.5" letter-spacing="1.3" text-anchor="end" fill="#666">CGI ROOF SHEETS</text>
+<text x="670.5" y="1419.6" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="end" fill="#5f7f62">→ re-roofing · temporary shelter</text>
+<path d="M793.1 1054.4 L656.4 1035.9 L628.4 1035.9" fill="none" stroke="#666" stroke-width="0.6"/>
+<rect x="652.9" y="1032.4" width="7" height="7" fill="#666"/>
+<text x="620.4" y="1033.9" font-size="14.5" letter-spacing="1.3" text-anchor="end" fill="#666">TIMBER BEAMS &amp; JOISTS</text>
+<text x="620.4" y="1049.9" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="end" fill="#5f7f62">→ reused framing · seismic bands</text>
+<path d="M911.0 779.1 L803.2 692.9 L775.2 692.9" fill="none" stroke="#666" stroke-width="0.6"/>
+<rect x="799.7" y="689.4" width="7" height="7" fill="#666"/>
+<text x="767.2" y="690.9" font-size="14.5" letter-spacing="1.3" text-anchor="end" fill="#666">DOORS &amp; WINDOWS</text>
+<text x="767.2" y="706.9" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="end" fill="#5f7f62">→ reused joinery</text>
+<path d="M1153.6 603.4 L1105.4 474.1 L1077.4 474.1" fill="none" stroke="#666" stroke-width="0.6"/>
+<rect x="1101.9" y="470.6" width="7" height="7" fill="#666"/>
+<text x="1069.4" y="472.1" font-size="14.5" letter-spacing="1.3" text-anchor="end" fill="#666">INTACT BRICKS</text>
+<text x="1069.4" y="488.1" font-size="11.5" font-style="italic" letter-spacing="0.5" text-anchor="end" fill="#5f7f62">→ reused masonry units</text>
+</g>
+<g id="washout" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<path d="M1427.8 496.8 A638.0 638.0 0 0 1 1948.1 1352.1" fill="none" stroke="#c62828" stroke-width="1.2" stroke-dasharray="2 4"/>
+</g>
+<g id="core" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif" text-anchor="middle">
+<circle cx="1350" cy="1130" r="312" fill="none" stroke="#111" stroke-width="0.6"/>
+<text x="1350" y="1090" font-size="22" letter-spacing="5" fill="#111">DEBRIS</text>
+<text x="1350" y="1120" font-size="22" letter-spacing="5" fill="#111">COMPOSITION</text>
+<text x="1350" y="1150" font-size="12" letter-spacing="1.5" font-style="italic" fill="#555">what the rubble is made of,</text>
+<text x="1350" y="1168" font-size="12" letter-spacing="1.5" font-style="italic" fill="#555">where it goes, what it could become</text>
+<line x1="1230" y1="1192" x2="1470" y2="1192" stroke="#111" stroke-width="0.6"/>
+<text x="1350" y="1234" font-size="30" letter-spacing="2" fill="#c62828">≥ 4 Mt</text>
+<text x="1350" y="1254" font-size="11" letter-spacing="1.2" fill="#555">EST. DEBRIS, 2015 GORKHA EARTHQUAKE</text>
+<text x="1350" y="1270" font-size="10" font-style="italic" fill="#777">(SWMTSC estimate, 2015)</text>
+</g>
+<g id="group_labels" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif">
+<path id="t_inert" d="M1376.1 831.1 A300.0 300.0 0 1 1 1295.6 1425.0" fill="none"/>
+<text font-size="11" letter-spacing="2.5" fill="#111"><textPath href="#t_inert" startOffset="50%" text-anchor="middle">INERT FRACTION · REACHES DUMP SITES</textPath></text>
+<path id="t_rec" d="M1322.8 819.2 A312.0 312.0 0 0 0 1241.0 1422.3" fill="none"/>
+<text font-size="11" letter-spacing="2.5" fill="#666"><textPath href="#t_rec" startOffset="50%" text-anchor="middle">RECOVERABLE FRACTION · STRIPPED BEFORE HAULING</textPath></text>
+</g>
+<g id="title" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif"><text x="110" y="100" font-size="30" letter-spacing="4" fill="#111">III. DEBRIS: COMPOSITION, FATE, REUSE</text>
+<text x="110" y="132" font-size="15" font-style="italic" fill="#555">Material families in Kathmandu C&amp;D rubble, the salvage/dump split, mapped destinations of dumped fill, and reuse pathways</text></g>
+<g id="legend" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="12.5" letter-spacing="1" fill="#222">
+<rect x="110" y="2033" width="46" height="14" fill="#e4e1d9" stroke="#111" stroke-width="0.8"/><rect x="110" y="2033" width="46" height="14" fill="url(#brick)"/><text x="174" y="2044">INERT MATERIAL (TEXTURE = MATERIAL FAMILY)</text>
+<rect x="110" y="2061" width="46" height="14" fill="#f1efe9" stroke="#888" stroke-width="0.8"/><rect x="110" y="2061" width="46" height="14" fill="url(#timber)"/><text x="174" y="2072">RECOVERABLE MATERIAL (SALVAGED BEFORE DUMPING)</text>
+<rect x="110" y="2091" width="46" height="10" fill="#c62828"/><text x="174" y="2100">DESTINATION OF DUMPED FILL, ∝ MAPPED ZONES (SEE BASE MAP A/B/C)</text>
+<text x="110" y="2128" font-style="italic" fill="#5f7f62">→ reuse pathway</text><text x="250" y="2128">LINK TO STRATEGY LAYER (MATERIAL DATASET + DEBRIS REUSE PROGRAMME)</text>
+<line x1="110" y1="2152" x2="156" y2="2152" stroke="#c62828" stroke-width="1.2" stroke-dasharray="2 4"/><text x="174" y="2156">MONSOON WASHOUT: UNCOMPACTED RIVERBANK FILL SLUMPS INTO CHANNELS</text>
+</g>
+<text x="110" y="2240" style="font-family:'Helvetica Neue',Helvetica,Arial,sans-serif" font-size="10.5" font-style="italic" fill="#777">Material ring is categorical (equal widths): no verified valley-wide composition by weight was found; replace with field/PDNA shares when available. Composition &amp; salvage behaviour: compiled sources (Acharya, LUT bachelor thesis; Kathmandu Post 2026). Debris estimate: SWMTSC via The Himalayan Times, 2015.</text>
+</svg>
